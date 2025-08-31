@@ -10,10 +10,10 @@ module.exports = {
     },
     extend: {
       colors: {
-        strongCyan: '#00bcd4',
-        lightBlue: '#add8e6',
-        darkGrayishBlue: '#607d8b',
-        grayishBlue: '#78909c',
+        strongCyan: 'hsl(171, 66%, 44%)',
+        lightBlue: 'hsl(233, 100%, 69%)',
+        darkGrayishBlue: 'hsl(210, 10%, 33%)',
+        grayishBlue: 'hsl(201, 11%, 66%)',
       },
       fontFamily: {
         sans: ['Bai Jamjuree', 'sans-serif'],

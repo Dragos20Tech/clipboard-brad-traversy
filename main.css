@@ -2,29 +2,14 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer base {
-  h1 {
-    @apply text-2xl;
-  }
-
-  h2 {
-    @apply text-3xl;
-  }
+body {
+    background-image: url('../images/bg-header-desktop.png');
+    background-size: contain;
+    background-repeat: no-repeat;
 }
 
-@layer components {
-  .btn-blue {
-    @apply bg-blue-500 text-white font-bold py-2 px-4 rounded hover:bg-blue-600;
-  }
-}
-
-.content-area {
-    @apply bg-gray-200 text-black;
-    height: theme('spacing.128');
-}
-
-@media screen(sm) {
+@media (max-width: 576px) {
     body {
-        @apply bg-black text-white;
+        background-image: url('../images/bg-header-mobile.png');
     }
 }
